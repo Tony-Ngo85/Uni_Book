@@ -1,0 +1,17 @@
+# Build output (sinh ra từ scripts/build.py, không cần commit)
+dist/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Local data app sinh ra khi chạy (nếu test trực tiếp trong repo)
+*.log
+__pycache__/
+*.pyc
